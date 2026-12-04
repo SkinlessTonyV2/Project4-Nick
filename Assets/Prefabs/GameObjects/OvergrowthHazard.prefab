@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2108113345020170368
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1063911297576008930, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_Name
+      value: OvergrowthHazard
+      objectReference: {fileID: 0}
+    - target: {fileID: 3517458939727641425, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -217973381559221849, guid: a24b9688238f8a44faee5b13bd434fe2, type: 3}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.447
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376793541021628029, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5490671448340001570, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.033352297
+      objectReference: {fileID: 0}
+    - target: {fileID: 5490671448340001570, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.04309982
+      objectReference: {fileID: 0}
+    - target: {fileID: 5490671448340001570, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 5490671448340001570, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.69
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1063911297576008930, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1628442312594455552}
+  m_SourcePrefab: {fileID: 100100000, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+--- !u!1 &1405756794096774242 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1063911297576008930, guid: b8d5ac30699f894458dcaaa968b11b34, type: 3}
+  m_PrefabInstance: {fileID: 2108113345020170368}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1628442312594455552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1405756794096774242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60fe28130871c8d4db77ade0a16eebae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OvergrowthHazard
+  speed: 5
+  damage: 1
+  health: 50
+  coinsDropped: 2
+  healthPerRun: 0.2
+  damagePerRun: 0.15
+  isBoss: 0
+  hitEffectPrefab: {fileID: 1996079847172625715, guid: 84900e7f145c69e46a226f8dbd3156c5, type: 3}
+  goldCoinPrefab: {fileID: 2676944655592103932, guid: a4dbd96bc6880c0459b1fc1b64ad748d, type: 3}
