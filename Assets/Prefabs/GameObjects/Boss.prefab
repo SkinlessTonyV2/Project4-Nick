@@ -157,7 +157,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Boss
   speed: 3
   damage: 2
-  health: 10
+  health: 100
   coinsDropped: 5
   healthPerRun: 0
   damagePerRun: 0

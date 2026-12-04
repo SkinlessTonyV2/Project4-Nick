@@ -17,7 +17,7 @@ public class Boss : Hazard
     {
         speed = 5f;
         damage = 3;
-        health = 10;
+        health = 100;
         coinsDropped = 5;
 
         healthPerRun = 0f;

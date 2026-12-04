@@ -1756,7 +1756,7 @@ MonoBehaviour:
     spawnRoom: {fileID: 7850368780113277892, guid: 5289cfd1cd264d64e8668ac9ff5c731d, type: 3}
     floorEnemies:
     - {fileID: 1210022198044332717, guid: 05d7c307a3a548f4caa9d2a6f7a61458, type: 3}
-  floorsPerEnvironment: 2
+  floorsPerEnvironment: 1
   enemySpawnChance: 0.5
   bossArena: {fileID: 6013427296278019323, guid: c0c67110be514484fbc19cefac8abfd8, type: 3}
   customSpawn: 0
